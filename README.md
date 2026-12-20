@@ -1,8 +1,8 @@
 # Funniest One-Line Alarm Clock Review
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-u--anhtan7d123--funniest--one--line--alarm--clock--review--fae747c5-blue)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5)
-[![GitHub repo](https://img.shields.io/badge/GitHub-Richat1801%2Fu--anhtan7d123--funniest--one--line--alarm--clock--review--fae747c5--entry-black)](https://github.com/Richat1801/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5-entry)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![make.fun · u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5](https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5)
+[![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/Richat1801/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5-entry/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5)
+[![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5/Richat1801/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5-entry/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5)
 
 Entry for the make.fun bounty
 [`u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5`](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5):
